@@ -44,7 +44,7 @@ CONFIG = {
     # IMPORTANT: Gmail mein 2-Step Verification ON karo
     # phir App Password banao: myaccount.google.com/apppasswords
     "sender_email"            : "aleemamjad099@gmail.com",
-    "sender_password"         : "fldd rvev rwfl ayzy",   # App Password (spaces OK)
+    "sender_password"         : "",   # App Password (spaces OK)
     "receiver_email"          : "aleemamjad25@gmail.com",
 
     # ── Sound ────────────────────────────────────────────
